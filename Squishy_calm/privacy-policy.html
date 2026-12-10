@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Squishy_Calm 개인정보처리방침 · Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #fafdfb;
+      --border: #d8e1dc;
+      --text: #2c3834;
+      --muted: #60726b;
+      --sage: #52806c;
+      --sage-soft: #dcebe2;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--sage-soft);
+      color: var(--text);
+    }
+    .summary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 28px;
+      font-size: 14.5px;
+    }
+    .summary strong {
+      color: var(--sage);
+    }
+    section {
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0 0 10px;
+      color: var(--text);
+    }
+    p {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+      font-size: 15px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--sage);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    code {
+      background: #f1f5f2;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      font-size: 14.5px;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Squishy_Calm</h1>
+        <div class="meta">
+          <span data-lang="ko">개인정보처리방침 · 패키지 ID: <code>com.squishycalm</code> · 시행일: 2026-12-10</span>
+          <span data-lang="en">Privacy Policy · Package ID: <code>com.squishycalm</code> · Effective: December 10, 2026</span>
+        </div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-ko" class="active" type="button" onclick="setLang('ko')">한국어</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- KOREAN VERSION -->
+    <article data-lang="ko">
+      <div class="summary">
+        <strong>핵심 요약:</strong> <strong>Squishy_Calm</strong>은 회원가입이나 로그인을 요구하지 않으며, 개발자가 이름·이메일·전화번호·위치·사진·음성 등 개인식별정보를 직접 수집하거나 자체 서버에 저장하지 않습니다.
+      </div>
+
+      <section>
+        <h2>1. 수집하는 개인정보 항목 및 수집 방법</h2>
+        <p>Squishy_Calm(이하 "앱")은 별도의 계정을 생성하지 않고 바로 사용할 수 있는 촉각·ASMR 피젯 앱입니다. 개발자는 사용자의 개인정보를 직접 수집하거나 외부 서버로 전송하지 않습니다.</p>
+        <ul>
+          <li><strong>기기 내 로컬 설정:</strong> 사운드·햅틱 켜기/끄기, 감도 설정, 피젯 모드 상태 등은 기기 내부 메모리/로컬 상태에만 임시 유지됩니다.</li>
+          <li><strong>제3자 광고 SDK(적용 시):</strong> 앱에 광고 서비스(Google AdMob)가 활성화된 버전에서는 광고 송출, 빈도 제어, 부정 클릭 방지 및 성과 측정을 위해 제3자 SDK가 광고 ID(Advertising ID), 대략적 위치(IP 기반), 기기 정보 및 앱 상호작용/진단 데이터를 처리할 수 있습니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. 기기 권한 및 센서 사용 안내</h2>
+        <ul>
+          <li><strong>진동 권한 (<code>VIBRATE</code>):</strong> 피젯 조작 시 햅틱 피드백 제공을 위해서만 사용됩니다.</li>
+          <li><strong>가속도계 / 중력 센서:</strong> 액체 버블(LiquidBubble) 모드에서 기기 기울기에 따른 실시간 물리 시뮬레이션에만 사용되며, 센서 값은 기기 밖으로 저장되거나 전송되지 않습니다.</li>
+          <li>앱은 카메라, 마이크, 연락처, 저장공간 파일, 정밀 위치(GPS) 권한을 요청하거나 사용하지 않습니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. 제3자 서비스 및 광고 안내</h2>
+        <p>앱은 무료 서비스 운영을 위해 선택형 보상형 광고(Calm Pass) 및 제한적 전면 광고를 제공할 수 있으며, 이 과정에서 Google LLC의 <strong>Google AdMob</strong> 서비스를 사용할 수 있습니다.</p>
+        <ul>
+          <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>Google 광고 및 파트너 데이터 사용 안내: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+          <li>맞춤형 광고 관리 및 거부: 기기의 <strong>설정 &gt; Google &gt; 광고</strong>에서 광고 ID를 재설정하거나 삭제할 수 있으며, <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서도 관리할 수 있습니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. 개인정보의 보관 및 파기</h2>
+        <p>개발자는 자체 서버에 사용자의 개인정보를 저장하지 않습니다. 기기 내에 저장된 앱 설정은 앱을 삭제하거나 기기의 앱 데이터 삭제 기능을 실행하면 즉시 파기됩니다. 제3자 광고 SDK가 처리하는 정보는 해당 사업자의 보관 정책을 따릅니다.</p>
+      </section>
+
+      <section>
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>앱은 만 13세 이상(대한민국 만 14세 이상)의 일반 사용자를 대상으로 하며, 법정대리인의 동의 없이 아동의 개인정보를 고의로 수집하지 않습니다. 아동의 개인정보가 의도치 않게 수집된 사실을 알게 될 경우 아래 연락처로 알려주시면 신속히 조치하겠습니다.</p>
+      </section>
+
+      <section>
+        <h2>6. 개인정보처리방침의 변경</h2>
+        <p>법령 또는 앱 기능 변경에 따라 본 방침이 수정될 수 있으며, 변경 시 본 페이지 상단의 시행일을 갱신하여 고지합니다.</p>
+      </section>
+
+      <section>
+        <h2>7. 문의처</h2>
+        <div class="contact-card">
+          본 개인정보처리방침이나 앱 이용과 관련한 문의는 아래 이메일로 연락해 주세요.<br>
+          <!-- 배포 전 실제 개발자 이메일 주소로 교체하세요 -->
+          <strong>이메일:</strong> <a href="mailto:contact@squishycalm.app">contact@squishycalm.app</a>
+        </div>
+      </section>
+    </article>
+
+    <!-- ENGLISH VERSION -->
+    <article data-lang="en">
+      <div class="summary">
+        <strong>Summary:</strong> <strong>Squishy_Calm</strong> does not require account registration or login. The developer does not directly collect, store, or sell personally identifiable information such as your name, email address, phone number, photos, audio, or precise location.
+      </div>
+
+      <section>
+        <h2>1. Information We Collect</h2>
+        <p>Squishy_Calm ("the App") is a calming tactile and ASMR fidget application designed to work without user accounts. The developer operates no backend servers that collect personal data.</p>
+        <ul>
+          <li><strong>On-device preferences:</strong> Sound and haptic toggles, sensitivity sliders, and active toy states are stored strictly locally on your device.</li>
+          <li><strong>Third-party advertising SDKs (when enabled):</strong> When advertising is enabled via Google AdMob, Google's SDK may automatically process technical data such as the Android Advertising ID, IP-derived approximate region, device diagnostics, and ad interaction events for ad delivery, frequency capping, and fraud prevention.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Device Permissions &amp; Sensors</h2>
+        <ul>
+          <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used solely to provide tactile haptic feedback during fidget interactions.</li>
+          <li><strong>Accelerometer / Gravity Sensor:</strong> Used solely on-device in real time to drive tilt physics in Liquid Bubble mode. Sensor readings are never recorded or transmitted off your device.</li>
+          <li>The App does not request access to your camera, microphone, contacts, media storage, or precise GPS location.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Advertising &amp; Third-Party Services</h2>
+        <p>To support free access, the App may include optional rewarded ads (Calm Pass) and cooldown-limited interstitial ads served through <strong>Google AdMob</strong> (Google LLC).</p>
+        <ul>
+          <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>How Google uses information from apps using its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+          <li>Ad personalization controls: You can reset or delete your Advertising ID at any time in Android <strong>Settings &gt; Google &gt; Ads</strong>, or manage preferences at <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Data Retention &amp; Deletion</h2>
+        <p>Because the developer does not store personal data on external servers, uninstalling the App or clearing App storage on your device immediately removes all local preferences. Any data processed by third-party ad providers is governed by their respective retention policies.</p>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy</h2>
+        <p>The App is intended for a general audience aged 13 and older and does not knowingly collect personal information from children under 13 (or the applicable minimum age in your jurisdiction). If you believe a child has provided personal information, please contact us so we can take prompt action.</p>
+      </section>
+
+      <section>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any revisions will be posted on this page with an updated effective date.</p>
+      </section>
+
+      <section>
+        <h2>7. Contact Us</h2>
+        <div class="contact-card">
+          If you have any questions about this Privacy Policy, please contact us:<br>
+          <!-- Replace with your real Google Play support email before publishing -->
+          <strong>Email:</strong> <a href="mailto:contact@squishycalm.app">contact@squishycalm.app</a>
+        </div>
+      </section>
+    </article>
+
+    <footer>
+      &copy; 2026 Squishy_Calm. All rights reserved.
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.body.classList.toggle('en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'ko';
+      document.getElementById('btn-ko').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+    }
+    if (new URLSearchParams(window.location.search).get('lang') === 'en') {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
