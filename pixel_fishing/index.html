@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>잔잔한 낚시터 | 힐링 도트 낚시 게임</title>
+  <style>
+    :root {
+      --bg: #0b1226;
+      --panel: #162340;
+      --border: #2f4778;
+      --text: #f4f1e8;
+      --sub: #a9b4cc;
+      --gold: #ffc83d;
+      --pearl: #bfe6ff;
+      --accent: #e07a5f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: linear-gradient(180deg, #0b1226 0%, #152950 55%, #0e2c4a 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .card {
+      max-width: 560px;
+      width: 100%;
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.8rem;
+      color: var(--gold);
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--pearl);
+      font-size: 0.98rem;
+    }
+    .desc {
+      margin: 0 0 24px;
+      color: var(--sub);
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+    .feat {
+      background: rgba(11, 18, 38, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 0.88rem;
+    }
+    .feat strong {
+      display: block;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 2px solid var(--border);
+      color: var(--text);
+      background: #243760;
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--gold);
+      color: #fff;
+    }
+    .foot {
+      margin-top: 22px;
+      font-size: 0.82rem;
+      color: var(--sub);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>잔잔한 낚시터</h1>
+    <p class="subtitle">포근한 도트 감성의 힐링 방치형 낚시 게임</p>
+    <p class="desc">
+      파도 소리와 빗소리, 손끝으로 전해지는 찌의 입질 진동과 함께<br />
+      5곳의 낚시터에서 50종의 물고기와 보물을 모아 나만의 수족관을 꾸며보세요.
+    </p>
+    <div class="features">
+      <div class="feat"><strong>5개 낚시터 · 50어종</strong>호수, 밤의 강, 깊은 바다, 산호 해변, 빙하 호수</div>
+      <div class="feat"><strong>살아있는 수족관</strong>헤엄치는 물고기, 먹이주기, 10종 꾸미기 장식</div>
+      <div class="feat"><strong>장비 &amp; 도감 수집</strong>10티어 장비 업그레이드와 쓰레기·보물 30종 수집</div>
+      <div class="feat"><strong>잔잔한 힐링 사운드</strong>시간대별 하늘과 날씨, 파도·빗소리·바람 앰비언트</div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="./privacy.html">개인정보처리방침 (Privacy Policy)</a>
+      <a class="btn" href="mailto:byungcookbs@gmail.com">문의하기</a>
+    </div>
+    <p class="foot">Package: <code>com.calm.pixel.fishing</code></p>
+  </div>
+</body>
+</html>
